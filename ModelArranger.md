@@ -29,3 +29,5 @@ Open up `ModelArranger.as`, and you'll see the following code:
 Yeah, you guessed it. Each line in the two arrays are connected, so be sure not to mess up the structure. I'm not good at expression so just write as how the code is written. Sorry, my bad. 😢
 # FEEDBACK
 If you find something wrong, submit it as an issue in this repository. I'll try to handle it as soon as I have some spare time.
+
+[以简体中文查看...](https://github.com/Paranoid-AF/SvenCoop_Plugins/wiki/ModelArranger)
