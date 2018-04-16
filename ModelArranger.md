@@ -11,11 +11,9 @@ This is a guide for ModelArranger, a plugin for servers to restrict player model
     		"concommandns" "mdlarr"  
     		}  
 
-4、 **\*\*IMPORTANT\*\*** You're **NOT READY YET**! This plugin requires an utility called PseudoHooks, you could get it from [here](https://github.com/anggaranothing/AngelScript-SvenCoop/tree/master/SvencoopAll/pseudo_hooks).
-
-5、 Copy all the files except for `pseudo_example.as` to your server's `/svencoop/scripts/plugins` directory.
-
-6、 The plugin is now installed, but you still need to configure. Proceed to the next section.
+4. **\*\*IMPORTANT\*\*** You're **NOT READY YET**! This plugin requires an utility called PseudoHooks, you could get it from [here](https://github.com/anggaranothing/AngelScript-SvenCoop/tree/master/SvencoopAll/pseudo_hooks).
+5. Copy all the files except for `pseudo_example.as` to your server's `/svencoop/scripts/plugins` directory.
+6. The plugin is now installed, but you still need to configure. Proceed to the next section.
 # CONFIGURATION
 Open up `ModelArranger.as`, and you'll see the following code:
 
