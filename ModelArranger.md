@@ -30,4 +30,4 @@ Yeah, you guessed it. Each line in the two arrays are connected, so be sure not 
 # FEEDBACK
 If you find something wrong, submit it as an issue in this repository. I'll try to handle it as soon as I have some spare time.
 
-[以简体中文查看...](https://github.com/Paranoid-AF/SvenCoop_Plugins/wiki/ModelArranger)
+[以简体中文查看...](https://github.com/Paranoid-AF/SvenCoop_Plugins/wiki/%E6%A8%A1%E5%9E%8B%E8%A7%84%E5%88%B6)
