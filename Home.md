@@ -3,4 +3,4 @@ Pick a page that you're looking for:
 * [EasyTeleport](https://github.com/Paranoid-AF/SvenCoop_Plugins/wiki/EasyTeleport)
 * [ModelArranger](https://github.com/Paranoid-AF/SvenCoop_Plugins/wiki/ModelArranger)
 
-English only for now.
+[以简体中文查看...](https://github.com/Paranoid-AF/SvenCoop_Plugins/wiki/%E4%B8%BB%E9%A1%B5)
